@@ -1,0 +1,9 @@
+{
+  "name": "College Attendance Manager",
+  "short_name": "Attendance",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#173b68",
+  "icons": []
+}
